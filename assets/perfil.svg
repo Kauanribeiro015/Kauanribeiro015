@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title">
+  <title id="title">Kauan Ribeiro · Desenvolvimento e suporte a sistemas</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#0d1b33"/><stop offset="1" stop-color="#133452"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#257b9b" stop-opacity=".55"/><stop offset="1" stop-color="#257b9b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" x2=".85" y2="1">
+      <stop stop-color="#b9ffdf"/><stop offset="1" stop-color="#3de2c9"/>
+    </linearGradient>
+    <linearGradient id="base" x2="1" y2=".2">
+      <stop stop-color="#3579bd"/><stop offset="1" stop-color="#1c456f"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.5" fill="#9bf1ff" opacity=".19"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="260" rx="22"/></clipPath>
+    <path id="tile" d="M-109 -6 -12 -57 Q0 -63 12 -57 L109 -6 Q121 0 109 6 L12 57 Q0 63 -12 57 L-109 6 Q-121 0 -109 -6Z"/>
+    <path id="edge" d="M-115 0V12 Q-115 15 -109 18 L-12 69 Q0 75 12 69 L109 18 Q115 15 115 12 V0 L0 60Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="260" fill="url(#bg)"/>
+    <rect x="604" width="516" height="260" fill="url(#grid)"/>
+    <ellipse cx="882" cy="130" rx="270" ry="202" fill="url(#halo)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="55" y="128" font-size="81" font-weight="700" letter-spacing="-3" fill="#f7fbff">Kauan Ribeiro</text>
+      <text x="58" y="183" font-size="31" letter-spacing="-.4" fill="#94f5dc">Desenvolvimento e suporte a sistemas</text>
+    </g>
+    <g stroke-width="2" fill="none" stroke-linejoin="round">
+      <path d="M612 -6 750 66 800 66 864 100 M702 267 775 228H1000L1130 159 M676 108 746 146H846 M1034 -6 952 37V75 M1130 88 1054 128H998" stroke="#609bd6" opacity=".6"/>
+      <path d="M618 214 690 176H763L876 116 1002 50H1070L1130 18 M943 176 1038 226 1130 226" stroke="#5fe6d5" opacity=".75"/>
+    </g>
+    <g fill="#84f4dd">
+      <circle cx="618" cy="214" r="5"/><circle cx="690" cy="176" r="4"/><circle cx="1070" cy="50" r="5"/><circle cx="1038" cy="226" r="5"/>
+    </g>
+    <g fill="#85b9fa">
+      <circle cx="676" cy="108" r="5"/><circle cx="750" cy="66" r="4"/><circle cx="1054" cy="128" r="4"/><circle cx="775" cy="228" r="4"/>
+    </g>
+    <g transform="translate(886 88)" stroke-linejoin="round">
+      <use href="#tile" y="98" opacity=".22" fill="#051529"/>
+      <use href="#edge" y="78" fill="#163354" stroke="#79aeef" stroke-width="2"/>
+      <use href="#tile" y="78" fill="url(#base)" stroke="#79aeef" stroke-width="2"/>
+      <use href="#edge" y="40" fill="#16537b" stroke="#55bcd3" stroke-width="2"/>
+      <use href="#tile" y="40" fill="#1d94ae" stroke="#66e4e1" stroke-width="2"/>
+      <use href="#edge" fill="#23a59f" stroke="#70f1dc" stroke-width="2"/>
+      <use href="#tile" fill="url(#mint)" stroke="#c5ffed" stroke-width="2"/>
+      <path d="M-31 -11 -54 0 -31 11 M9 -19 -9 19 M31 -11 54 0 31 11" stroke="#103550" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+</svg>
